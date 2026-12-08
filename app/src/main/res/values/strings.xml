@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Sidar tanriverdi project</string>
+    <string name="weather_result_text">Weather results will appear here</string>
+    <string name="main_title">Weather App</string>
+    <string name="hint_enter_city">Enter City Name</string>
+    <string name="btn_search">Get Forecast</string>
+    <string name="toast_enter_city">Please enter a city name</string>
+</resources>
